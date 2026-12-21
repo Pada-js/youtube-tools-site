@@ -15,7 +15,7 @@
     <section aria-labelledby="fr-title">
       <h2 id="fr-title">Choisissez comment consulter vos vidéos</h2>
       <p>Youtube Tools est une extension Chrome qui personnalise la consultation et la navigation sur YouTube et YouTube Music sur ordinateur.</p>
-      <p>La version 2.2.0 est disponible sur le Chrome Web Store depuis le 21 décembre 2026.</p>
+      <p>La version 2.3.2 est en préparation pour le Chrome Web Store. La fiche du Store indique la version actuellement disponible.</p>
       <p><a href="https://chromewebstore.google.com/detail/abjjdhodooekhmkdgonhcjdojodngpka">Consulter la fiche Chrome Web Store</a>.</p>
       <h3>Sur YouTube</h3>
       <ul>
@@ -25,21 +25,23 @@
         <li><strong>Ouvrir dans un nouvel onglet</strong> : choisissez Aucun, Shorts, Vidéo ou Shorts+Vidéo. Le réglage est désactivé par défaut avec Aucun ; il s’applique aux liens vidéo des pages YouTube.</li>
       </ul>
       <p>Ces réglages se trouvent dans le popup, sans recharger la page. La case « Basculer vers le nouvel onglet » est décochée par défaut pour ouvrir les liens choisis en arrière-plan ; cochez-la pour afficher automatiquement le nouvel onglet. Un clic gauche normal ou Entrée ouvre les liens choisis. Les clics avec touches de modification, le clic du milieu, les menus et le lecteur gardent leur fonctionnement habituel.</p>
-      <h3>Sur YouTube Music, avec la version 2.2.0</h3>
+      <h3>Sur YouTube Music</h3>
       <ul>
         <li><strong>Mode Clean</strong> : profitez du lecteur plein fenêtre. Les commandes apparaissent au mouvement de la souris ou au clavier, puis se masquent après inactivité.</li>
         <li><strong>Vidéo automatique</strong> : sélectionnez le clip natif lorsqu’il est disponible pour le morceau. Vous pouvez ensuite revenir manuellement à l’audio.</li>
         <li><strong>Préférer la HD</strong> : demandez la meilleure qualité HD proposée par le lecteur. La résolution effective dépend du clip, du compte, du réseau et des capacités natives ; elle n’est pas garantie.</li>
+        <li><strong>Karaoké (bêta)</strong> : affichez les paroles minutées de LRCLIB sur le lecteur lorsqu’une correspondance est disponible. La disponibilité et la synchronisation ne sont pas garanties, notamment quand le clip diffère de la version album.</li>
       </ul>
-      <p>Clean et Vidéo automatique se règlent avec deux boutons dans la barre de lecture Music, juste avant le menu d’actions. Préférer la HD reste dans le popup, qui affiche les options du site actif. Les trois options Music sont désactivées par défaut. Elles utilisent uniquement les possibilités du lecteur natif.</p>
-      <p>Huit préférences peuvent être conservées localement : cinq pour YouTube et trois pour Music. Les éléments de page, les informations du morceau, les qualités proposées par le lecteur et les adresses de liens sont traités dans votre navigateur, sans envoi au développeur ni enregistrement d’un historique par l’extension. La lecture et l’ouverture des vidéos utilisent les connexions habituelles de YouTube.</p>
+      <p>Clean, Vidéo automatique et Karaoké se règlent avec trois boutons dans la barre de lecture Music, juste avant le menu d’actions. Préférer la HD reste dans le popup, qui affiche les options du site actif. Les quatre options Music sont désactivées par défaut. Clean, Vidéo automatique et HD utilisent les possibilités du lecteur natif.</p>
+      <p>Neuf préférences peuvent être conservées localement : cinq pour YouTube et quatre pour Music. Les éléments de page, les informations du morceau, les qualités proposées par le lecteur et les adresses de liens sont traités dans votre navigateur, sans envoi au développeur ni enregistrement d’un historique par l’extension. La lecture et l’ouverture des vidéos utilisent les connexions habituelles de YouTube.</p>
+      <p>Lorsque Karaoké est activé et le lecteur Music visible, la recherche de paroles transmet directement le titre, le premier artiste et la durée à LRCLIB par HTTPS. LRCLIB reçoit l’adresse IP de connexion ; aucun identifiant ou URL vidéo ni donnée de compte Google ne lui est envoyé. L’extension ne capture aucun son et n’utilise pas de reconnaissance vocale. Consultez la <a href="privacy/">politique de confidentialité</a> pour les destinataires et la conservation.</p>
       <p>L’interface suit la langue de Chrome et prend en charge 15 langues, avec repli en anglais.</p>
       <p>Youtube Tools a remplacé Pada Hub, anciennement Pada-Addon. Les anciens modules pour les autres sites ne sont plus inclus.</p>
     </section>
     <section id="english" lang="en" aria-labelledby="en-title">
       <h2 id="en-title">Choose how you browse your videos</h2>
       <p>Youtube Tools is a Chrome extension for customizing viewing and navigation on desktop YouTube and YouTube Music.</p>
-      <p>Version 2.2.0 is available on the Chrome Web Store as of December 21, 2026.</p>
+      <p>Version 2.3.2 is being prepared for the Chrome Web Store. The Store listing shows the currently available version.</p>
       <p><a href="https://chromewebstore.google.com/detail/abjjdhodooekhmkdgonhcjdojodngpka">View the Chrome Web Store listing</a>.</p>
       <h3>On YouTube</h3>
       <ul>
@@ -49,14 +51,16 @@
         <li><strong>Open in new tab</strong>: choose None, Shorts, Video, or Shorts+Video. None is selected by default; the setting applies to video links on YouTube pages.</li>
       </ul>
       <p>Control these settings from the popup, without reloading the page. The “Switch to the new tab” checkbox is unchecked by default to open chosen links in the background; check it to switch automatically to the new tab. A normal left click or Enter opens matching links in a new tab. Modified clicks, middle clicks, menus, and the player keep their usual behavior.</p>
-      <h3>On YouTube Music, with version 2.2.0</h3>
+      <h3>On YouTube Music</h3>
       <ul>
         <li><strong>Clean mode</strong>: enjoy a full-window player. Controls appear when you move the pointer or use the keyboard, then hide after inactivity.</li>
         <li><strong>Automatic video</strong>: select the native music video when one is available for the track. You can then switch back to audio manually.</li>
         <li><strong>Prefer HD</strong>: request the best HD quality offered by the player. Actual resolution depends on the video, account, network, and native capabilities; it is not guaranteed.</li>
+        <li><strong>Karaoke (beta)</strong>: display LRCLIB’s timed lyrics over the player when a match is available. Availability and synchronization are not guaranteed, particularly when the music video differs from the album version.</li>
       </ul>
-      <p>Clean and Automatic video have two buttons in Music’s playback bar, just before the actions menu. Prefer HD stays in the popup, which shows settings for the active site. All three Music options are off by default. They use only the native player’s capabilities.</p>
-      <p>Eight preferences can be stored locally: five for YouTube and three for Music. Page elements, track information, quality levels offered by the player, and link addresses are processed in your browser, without being sent to the developer or kept as a history by the extension. Playback and opening videos use YouTube’s usual connections.</p>
+      <p>Clean, Automatic video, and Karaoke have three buttons in Music’s playback bar, just before the actions menu. Prefer HD stays in the popup, which shows settings for the active site. All four Music options are off by default. Clean, Automatic video, and HD use the native player’s capabilities.</p>
+      <p>Nine preferences can be stored locally: five for YouTube and four for Music. Page elements, track information, quality levels offered by the player, and link addresses are processed in your browser, without being sent to the developer or kept as a history by the extension. Playback and opening videos use YouTube’s usual connections.</p>
+      <p>When Karaoke is enabled and the Music player is visible, lyric searches send the title, first artist, and duration directly to LRCLIB over HTTPS. LRCLIB receives the connection’s IP address; no video ID or URL or Google account data is sent to it. The extension does not capture sound or use speech recognition. See the <a href="privacy/">privacy policy</a> for recipients and retention.</p>
       <p>The interface follows Chrome’s language and supports 15 languages, with English as the fallback.</p>
       <p>Youtube Tools replaced Pada Hub, previously called Pada-Addon. The former modules for other sites are no longer included.</p>
     </section>
