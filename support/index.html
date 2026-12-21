@@ -14,47 +14,65 @@
   <main>
     <section aria-labelledby="fr-title">
       <h2 id="fr-title">Utiliser Youtube Tools</h2>
-      <p>La version 2.1.0 est publiée sur le Chrome Web Store depuis le 19 décembre 2026, avec le menu d’ouverture des liens dans un nouvel onglet. Cette aide prépare aussi le correctif 2.1.2, qui n’est pas encore publié.</p>
-      <p>Ouvrez le popup depuis la barre d’outils Chrome. Les trois interrupteurs du flux d’abonnements et le menu d’ouverture des liens fonctionnent séparément ; leurs changements s’appliquent sans recharger la page.</p>
+      <p>Cette aide décrit la version 2.2.0, préparée pour soumission au Chrome Web Store. Sa disponibilité dépend de la validation de Google.</p>
+      <p>Ouvrez le popup depuis la barre d’outils Chrome. Il affiche les options du site actif : YouTube ou YouTube Music. Les réglages s’appliquent sans recharger la page. Sur Music, Clean et Vidéo automatique se règlent directement dans la barre de lecture ; Préférer la HD se règle dans le popup.</p>
       <h3>Retrouver la grille native</h3>
       <p>Dans le flux d’abonnements, désactivez « Liste des abonnements ». Les deux options de sections fonctionnent aussi en grille. Pour retrouver toutes les sections natives, désactivez également leur masquage.</p>
       <h3>Où sont les Shorts ?</h3>
       <p>Si « Séparer les Shorts » est activé, utilisez le bouton Shorts ajouté près de « Tous les abonnements ». Désactivez l’option pour réafficher les Shorts dans le flux principal. La page Shorts dédiée conserve sa présentation native.</p>
       <h3>Ouvrir les vidéos dans un nouvel onglet</h3>
       <p>Dans « Ouvrir dans un nouvel onglet », choisissez Aucun, Shorts, Vidéo ou Shorts+Vidéo. Aucun est sélectionné au premier usage. L’option s’applique aux liens de vidéos classiques et de Shorts des pages YouTube, selon le type choisi.</p>
-      <p>Utilisez un clic gauche normal ou Entrée sur le lien. À partir de 2.1.2, la case « Basculer vers le nouvel onglet » est décochée par défaut : les liens choisis s’ouvrent en arrière-plan pour continuer à parcourir la page. Cochez-la pour afficher automatiquement le nouvel onglet. Sa valeur est conservée lorsque le menu est sur Aucun. Les raccourcis Ctrl, Commande, Maj et Alt, le clic du milieu, les menus, les liens de chaînes et les commandes du lecteur conservent leur comportement habituel. Choisissez Aucun pour retrouver l’ouverture native des liens.</p>
+      <p>Utilisez un clic gauche normal ou Entrée sur le lien. La case « Basculer vers le nouvel onglet » est décochée par défaut : les liens choisis s’ouvrent en arrière-plan pour continuer à parcourir la page. Cochez-la pour afficher automatiquement le nouvel onglet. Sa valeur est conservée lorsque le menu est sur Aucun. Les raccourcis Ctrl, Commande, Maj et Alt, le clic du milieu, les menus, les liens de chaînes et les commandes du lecteur conservent leur comportement habituel. Choisissez Aucun pour retrouver l’ouverture native des liens. Ce réglage concerne <code>www.youtube.com</code>, pas YouTube Music.</p>
+      <h3>Mode Clean sur YouTube Music</h3>
+      <p>Ouvrez la page de lecture Music, puis utilisez le bouton « Mode Clean » dans la barre de lecture, juste avant le menu d’actions. Son infobulle indique son nom et son fond indique son état. Le lecteur occupe la fenêtre, en gardant la barre d’adresse Chrome accessible. Bougez la souris ou utilisez le clavier pour afficher les commandes ; elles se masquent ensuite après inactivité et restent visibles pendant leur utilisation au clavier.</p>
+      <p>Utilisez de nouveau le bouton pour retrouver la présentation native. Quitter la page de lecture restaure aussi la présentation native ; votre préférence reste enregistrée pour la prochaine ouverture du lecteur. Clean ne modifie pas la lecture, sa position ou le volume.</p>
+      <h3>Vidéo automatique sur YouTube Music</h3>
+      <p>Utilisez le second bouton, « Vidéo automatique », dans la même barre. Lorsqu’un clip est disponible, l’extension sélectionne le bouton Vidéo natif une fois par morceau. Vous pouvez ensuite choisir manuellement l’audio pour ce morceau. Un titre sans clip disponible conserve son comportement natif. L’option est désactivée par défaut, comme Clean et Préférer la HD.</p>
+      <h3>Préférer la HD sur YouTube Music</h3>
+      <p>Sur un onglet <code>music.youtube.com</code>, ouvrez le popup et activez « Préférer la HD ». L’extension demande la meilleure qualité HD réellement proposée par le lecteur, avec des essais limités au chargement du morceau. Elle ne débloque pas de qualité indisponible. Le clip, le compte, le réseau et les choix du lecteur déterminent la résolution effective ; une demande acceptée ne garantit pas la HD. Désactivez l’option pour laisser le lecteur gérer la qualité automatiquement.</p>
+      <h3>Conserver ses réglages</h3>
+      <p>Les cinq préférences YouTube et les trois préférences Music sont indépendantes et conservées localement dans le profil Chrome. Elles s’appliquent aux onglets de ce profil et ne sont pas synchronisées entre appareils. L’interface suit la langue de Chrome, avec repli en anglais.</p>
       <h3>Un réglage ne s’applique plus</h3>
       <ol>
-        <li>Pour les trois options du flux, vérifiez que vous êtes sur <code>youtube.com/feed/subscriptions</code>. Pour le nouvel onglet, vérifiez le type de lien choisi sur une page <code>www.youtube.com</code>.</li>
-        <li>Ouvrez le popup et vérifiez les interrupteurs, le menu et, à partir de 2.1.2, la case de bascule vers le nouvel onglet.</li>
+        <li>Pour les trois options du flux, vérifiez que vous êtes sur <code>www.youtube.com/feed/subscriptions</code>. Pour le nouvel onglet, vérifiez le type de lien choisi sur <code>www.youtube.com</code>. Pour Music, utilisez <code>music.youtube.com</code> et ouvrez la page de lecture pour Clean.</li>
+        <li>Vérifiez les options dans le popup et, sur Music, les deux boutons dans la barre de lecture. Les infobulles donnent leur nom ; Tab puis Entrée ou Espace permettent de les utiliser au clavier.</li>
         <li>Rechargez l’onglet après une mise à jour de l’extension.</li>
         <li>Vérifiez si une autre extension modifie le même comportement.</li>
       </ol>
-      <p>Une modification du site YouTube peut nécessiter une mise à jour de Youtube Tools.</p>
+      <p>Une modification des sites YouTube ou YouTube Music peut nécessiter une mise à jour de Youtube Tools.</p>
       <h3>Signaler un problème</h3>
-      <p><a href="https://github.com/Pada-js/youtube-tools-site/issues">Ouvrir un signalement public sur GitHub</a>. Indiquez la version de l’extension, la version de Chrome, la langue de YouTube, l’option choisie et les étapes pour reproduire le problème. Les signalements sont publics : masquez vos informations personnelles dans les captures et ne partagez jamais de mot de passe.</p>
+      <p><a href="https://github.com/Pada-js/youtube-tools-site/issues">Ouvrir un signalement public sur GitHub</a>. Indiquez la version de l’extension, la version de Chrome, le site concerné (YouTube ou Music), sa langue, l’option choisie et les étapes pour reproduire le problème. Les signalements sont publics : masquez vos informations personnelles dans les captures et ne partagez jamais de mot de passe.</p>
     </section>
     <section id="english" lang="en" aria-labelledby="en-title">
       <h2 id="en-title">Using Youtube Tools</h2>
-      <p>Version 2.1.0 has been published on the Chrome Web Store since December 19, 2026, including the menu for opening links in a new tab. This help also prepares for fix 2.1.2, which is not yet published.</p>
-      <p>Open the popup from Chrome’s toolbar. The three subscriptions-feed switches and the link-opening menu are independent; changes apply without reloading the page.</p>
+      <p>This help describes version 2.2.0, prepared for submission to the Chrome Web Store. Availability depends on Google’s review.</p>
+      <p>Open the popup from Chrome’s toolbar. It shows settings for the active site: YouTube or YouTube Music. Changes apply without reloading the page. On Music, Clean and Automatic video are set directly in the playback bar; Prefer HD is set in the popup.</p>
       <h3>Restore the native grid</h3>
       <p>In the subscriptions feed, turn off “Subscriptions list.” The two section options also work in grid view. To restore all native sections, turn off their hiding options as well.</p>
       <h3>Where are Shorts?</h3>
       <p>When “Separate Shorts” is enabled, use the Shorts button added beside All subscriptions. Turn the option off to show Shorts in the main feed again. The dedicated Shorts page keeps its native layout.</p>
       <h3>Open videos in a new tab</h3>
       <p>Under “Open in new tab,” choose None, Shorts, Video, or Shorts+Video. None is selected on first use. The setting applies to regular video and Shorts links on YouTube pages, according to your choice.</p>
-      <p>Use a normal left click or Enter on the link. From 2.1.2, the “Switch to the new tab” checkbox is unchecked by default: chosen links open in the background so you can keep browsing the page. Check it to switch automatically to the new tab. Its value is kept when the menu is set to None. Ctrl, Command, Shift, Alt, middle clicks, menus, channel links, and player controls keep their normal behavior. Choose None to restore native link opening.</p>
+      <p>Use a normal left click or Enter on the link. The “Switch to the new tab” checkbox is unchecked by default: chosen links open in the background so you can keep browsing the page. Check it to switch automatically to the new tab. Its value is kept when the menu is set to None. Ctrl, Command, Shift, Alt, middle clicks, menus, channel links, and player controls keep their normal behavior. Choose None to restore native link opening. This setting applies to <code>www.youtube.com</code>, not YouTube Music.</p>
+      <h3>Clean mode on YouTube Music</h3>
+      <p>Open Music’s player page, then use the “Clean mode” button in the playback bar, just before the actions menu. Its tooltip gives its name and its background shows its state. The player fills the window while Chrome’s address bar stays accessible. Move the pointer or use the keyboard to show controls; they hide after inactivity and stay visible while you use them with the keyboard.</p>
+      <p>Use the button again to restore the native layout. Leaving the player page also restores the native layout; your preference stays saved for the next time you open the player. Clean does not change playback, its position, or volume.</p>
+      <h3>Automatic video on YouTube Music</h3>
+      <p>Use the second button, “Automatic video,” in the same bar. When a music video is available, the extension selects the native Video button once per track. You can then choose audio manually for that track. A track without an available video keeps its native behavior. The option is off by default, as are Clean and Prefer HD.</p>
+      <h3>Prefer HD on YouTube Music</h3>
+      <p>On a <code>music.youtube.com</code> tab, open the popup and enable “Prefer HD.” The extension requests the best HD quality actually offered by the player, with limited attempts when the track loads. It does not unlock unavailable qualities. The video, account, network, and player choices determine actual resolution; an accepted request does not guarantee HD. Turn the option off to let the player manage quality automatically.</p>
+      <h3>Keep your settings</h3>
+      <p>The five YouTube preferences and three Music preferences are independent and stored locally in the Chrome profile. They apply to tabs in that profile and are not synced between devices. The interface follows Chrome’s language, with English as the fallback.</p>
       <h3>A setting has stopped working</h3>
       <ol>
-        <li>For the three feed options, check that you are on <code>youtube.com/feed/subscriptions</code>. For new tabs, check the selected link type on a <code>www.youtube.com</code> page.</li>
-        <li>Open the popup and check the switches, menu and, from 2.1.2, the new-tab switching checkbox.</li>
+        <li>For the three feed options, check that you are on <code>www.youtube.com/feed/subscriptions</code>. For new tabs, check the selected link type on <code>www.youtube.com</code>. For Music, use <code>music.youtube.com</code> and open the player page for Clean.</li>
+        <li>Check the popup settings and, on Music, the two buttons in the playback bar. Their tooltips give their names; use Tab followed by Enter or Space to operate them with the keyboard.</li>
         <li>Reload the tab after an extension update.</li>
         <li>Check whether another extension changes the same behavior.</li>
       </ol>
-      <p>A change to YouTube’s website may require an update to Youtube Tools.</p>
+      <p>A change to YouTube or YouTube Music may require an update to Youtube Tools.</p>
       <h3>Report a problem</h3>
-      <p><a href="https://github.com/Pada-js/youtube-tools-site/issues">Open a public issue on GitHub</a>. Include the extension version, Chrome version, YouTube language, chosen setting, and steps to reproduce the issue. Reports are public: hide personal information in screenshots and never share a password.</p>
+      <p><a href="https://github.com/Pada-js/youtube-tools-site/issues">Open a public issue on GitHub</a>. Include the extension version, Chrome version, affected site (YouTube or Music), its language, chosen setting, and steps to reproduce the issue. Reports are public: hide personal information in screenshots and never share a password.</p>
     </section>
   </main>
   <footer>Projet indépendant, sans affiliation à YouTube ou Google. <span lang="en">Independent project, not affiliated with YouTube or Google.</span></footer>
